@@ -10,12 +10,12 @@
 }
 
 :root {
-    --roxo: #7139A8;
-    --lilas: #B99AE8;
-    --azul: #A6D8F5;
-    --branco: #F8F5FC;
-    --texto: #38294B;
-    --cinza: #71677D;
+    --vermelho: #ffcecec0;
+    --beje: #ffd6d6;
+    --branco: #ffe3e3;
+    --branco: #d40000;
+    --texto: #ffffff;
+    --preto: #f8d4d4;
 }
 
 body {
@@ -27,11 +27,11 @@ body {
 /* MENU */
 header {
     width: 100%;
-    background: #ffffff;
+    background: #b60000;
     position: sticky;
     top: 0;
     z-index: 1000;
-    box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+    box-shadow: 0 3px 15px rgba(255, 225, 225, 0.05);
 }
 
 .navbar {
@@ -81,7 +81,7 @@ footer span {
     align-items: center;
     justify-content: space-between;
     gap: 50px;
-    background: linear-gradient(120deg, #F8F5FC, #EDE2FA);
+    background: linear-gradient(120deg, #a00000, #ff8181);
 }
 
 .inicio-texto {
@@ -108,7 +108,7 @@ footer span {
 
 .inicio h2 {
     font-size: 23px;
-    color: #8961B5;
+    color: #000000;
     margin-bottom: 20px;
 }
 
@@ -121,7 +121,7 @@ footer span {
 .botao {
     display: inline-block;
     background: var(--roxo);
-    color: white;
+    color: rgb(0, 0, 0);
     padding: 14px 28px;
     border-radius: 30px;
     text-decoration: none;
@@ -130,7 +130,7 @@ footer span {
 }
 
 .botao:hover {
-    background: #50227F;
+    background: #ffeaea;
     transform: translateY(-4px);
 }
 
@@ -149,8 +149,8 @@ footer span {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    color: white;
-    box-shadow: 0 15px 35px rgba(113,57,168,0.25);
+    color: rgb(0, 0, 0);
+    box-shadow: 0 15px 35px rgb(241, 243, 255);
 }
 
 .imagem-fundo span {
@@ -159,7 +159,7 @@ footer span {
 
 .imagem-fundo h2 {
     font-size: 110px;
-    color: white;
+    color: rgb(255, 255, 255);
     margin: 0;
 }
 
@@ -199,11 +199,11 @@ footer span {
 }
 
 .sobre-card {
-    background: white;
+    background: rgb(124, 0, 0);
     padding: 35px 25px;
     border-radius: 18px;
     text-align: center;
-    box-shadow: 0 5px 25px rgba(0,0,0,0.05);
+    box-shadow: 0 5px 25px rgba(255, 162, 120, 0.05);
     transition: 0.3s;
 }
 
@@ -232,7 +232,7 @@ footer span {
 
 /* FORMAÇÃO */
 .formacao {
-    background: #EEE5F8;
+    background: #8a0000;
 }
 
 .formacao-card {
@@ -253,7 +253,7 @@ footer span {
 
 .formacao-item {
     position: relative;
-    background: white;
+    background: rgb(255, 0, 106);
     padding: 25px;
     border-radius: 15px;
     margin-bottom: 25px;
@@ -295,10 +295,10 @@ footer span {
 
 .habilidade {
     padding: 30px 20px;
-    background: white;
+    background: rgb(0, 0, 0);
     border-radius: 15px;
     text-align: center;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    box-shadow: 0 5px 20px rgba(255, 0, 0, 0.05);
     transition: 0.3s;
 }
 
@@ -319,10 +319,10 @@ footer span {
 
 .pontos-fortes {
     margin-top: 40px;
-    background: linear-gradient(120deg, var(--roxo), #9D71C9);
+    background: linear-gradient(120deg, var(--roxo), #ff7d7d);
     padding: 30px;
     border-radius: 15px;
-    color: white;
+    color: rgb(255, 255, 255);
     text-align: center;
 }
 
@@ -336,7 +336,7 @@ footer span {
 
 /* EQUIPE */
 .equipe {
-    background: #EEE5F8;
+    background: #8b0000;
 }
 
 .equipe-conteudo {
@@ -346,7 +346,7 @@ footer span {
 }
 
 .equipe-conteudo > div {
-    background: white;
+    background: rgb(197, 93, 93);
     padding: 35px;
     border-radius: 18px;
     text-align: center;
@@ -371,11 +371,11 @@ footer span {
 }
 
 .interesse {
-    background: white;
+    background: rgb(139, 21, 0);
     text-align: center;
     padding: 30px 15px;
     border-radius: 18px;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    box-shadow: 0 5px 20px rgba(255, 0, 0, 0.05);
     transition: 0.3s;
 }
 
@@ -399,12 +399,12 @@ footer span {
 .objetivos {
     padding: 90px 10%;
     text-align: center;
-    background: linear-gradient(135deg, #7139A8, #A98BD4);
-    color: white;
+    background: linear-gradient(135deg, #ff0000, #000000);
+    color: rgb(255, 255, 255);
 }
 
 .objetivos > p:first-child {
-    color: #E6D5FF;
+    color: #ffffff;
 }
 
 .objetivos h2 {
@@ -417,20 +417,20 @@ footer span {
     margin: auto;
     line-height: 2;
     font-size: 15px;
-    color: #F5ECFF;
+    color: #ffdcdc;
 }
 
 .objetivos h3 {
     margin-top: 35px;
-    color: white;
+    color: rgb(255, 255, 255);
 }
 
 /* RODAPÉ */
 footer {
     padding: 40px 10%;
     text-align: center;
-    background: #2E1D40;
-    color: white;
+    background: #e60000;
+    color: rgb(255, 255, 255);
 }
 
 footer h2 {
@@ -440,7 +440,7 @@ footer h2 {
 
 footer p {
     font-size: 13px;
-    color: #D7C8E5;
+    color: #000000;
     margin-bottom: 8px;
 }
 
